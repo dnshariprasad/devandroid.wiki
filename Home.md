@@ -1,7 +1,7 @@
 ## Android
 
 ### Android Framework
-### [Java](https://github.com/dnshariprasad/devandroid/blob/master/Java)
+### [Java](https://github.com/dnshariprasad/devandroid/wiki/Java)
 ### Kotlin
 ### Design Patterns
 ### Data Structures
