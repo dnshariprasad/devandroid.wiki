@@ -1,1 +1,2 @@
-Android
+* Doze Mode
+* Job Scheduler
