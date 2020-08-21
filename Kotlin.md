@@ -14,3 +14,5 @@
   * Less code, more results
   * code looks clean
 
+* No static functions or methods in Kotlin
+
